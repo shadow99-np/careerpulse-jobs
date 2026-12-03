@@ -410,6 +410,11 @@ button, input, select, textarea {
   position: relative;
 }
 
+.ad-slot--live {
+  background-color: transparent;
+  border: 1px solid var(--border-light);
+}
+
 .ad-slot-title {
   font-family: var(--font-mono);
   font-size: 0.78rem;
@@ -1153,13 +1158,5 @@ button, input, select, textarea {
 
   .ad-mobile-only {
     display: flex;
-  }
-
-  .mobile-sticky-ad {
-    display: flex;
-  }
-
-  body {
-    padding-bottom: 72px;
   }
 }

@@ -1,29 +1,22 @@
 # CareerPulse — Job Portal Landing Page
 
-A clean, responsive static job marketplace landing page where **companies post job openings** and **everyday job seekers apply** directly — ready to import into any static hosting provider with **dedicated Adsterra Ad Unit slots**.
+A clean, responsive static job marketplace landing page where **companies post job openings** and **everyday job seekers apply** directly — ready to import into Netlify, Vercel, Cloudflare Pages, or GitHub Pages.
 
-## Features
-- **Live Job Search & Filtering**: Filter by keyword, location, Remote, Full-Time, Part-Time, Entry Level, and sort by newest or highest salary.
-- **Apply Now Modal**: Simple, human-friendly application form for job seekers with instant confirmation.
-- **Post a Job Modal**: Companies can publish a new job listing that immediately appears on the board.
-- **Zero Build Step**: Pure `HTML`, `CSS`, and `JavaScript` — works out of the box on Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
+## Integrated Adsterra Ad Units (`jobbhop.netlify.app`)
 
-## Adsterra Ad Unit Locations
-All ad formats from the Adsterra publisher dashboard have dedicated, clearly commented slots:
+| Ad Unit Format | Unit ID | Status | Placement |
+| :--- | :--- | :--- | :--- |
+| **Popunder** (`Popunder_1`) | `32634504` | **Live** | Before `</head>` in `index.html` |
+| **Native Banner** (`NativeBanner_1`) | `32634505` | **Live** | In-feed inside the job board in `index.html` |
+| **Smartlink** (`Smartlink_1`) | `32634506` | **Live** | Featured Partner CTA card in `index.html` |
+| **Social Bar** (`SocialBar_1`) | `32634507` | **Live** | Before `</body>` in `index.html` |
+| **Banner 468×60** (`468x60_1`) | `32634508` | **`atOptions` added** | Mid-page banner (`#adsterra-468x60-mid`) — add the 2nd `<script src=".../invoke.js"></script>` line |
+| **Banner 160×300** (`160x300_1`) | `32634509` | **`atOptions` added** | Sidebar vertical banner (`#adsterra-160x300`) — add the 2nd `<script src=".../invoke.js"></script>` line |
+| **Banner 320×50** (`320x50_1`) | `32634510` | **`atOptions` added** | Mobile top banner (`#adsterra-320x50-top`) — add the 2nd `<script src=".../invoke.js"></script>` line |
+| **Banner 728×90** (`728x90_1`) | `32634511` | **`atOptions` added** | Desktop top leaderboard (`#adsterra-728x90-top`) — add the 2nd `<script src=".../invoke.js"></script>` line |
+| **Banner 160×600** (`160x600_1`) | `32634512` | **`atOptions` added** | Sidebar wide skyscraper (`#adsterra-160x600`) — add the 2nd `<script src=".../invoke.js"></script>` line |
+| **Banner 300×250** (`300x250_1`) | `32634513` | **`atOptions` added** | Sidebar medium rectangle (`#adsterra-300x250`) — add the 2nd `<script src=".../invoke.js"></script>` line |
 
-| Ad Unit Format | Where to Paste Your Code |
-| :--- | :--- |
-| **Popunder** | `index.html` (`<!-- ADSTERRA: POPUNDER SCRIPT START -->` before `</body>` or in `<head>`) |
-| **Social Bar** | `index.html` (`<!-- ADSTERRA: SOCIAL BAR SCRIPT START -->` before `</body>`) |
-| **Native Banner** | `app.js` inside `<div id="adsterra-native-banner">` |
-| **Smartlink** | `app.js` replace `#smartlink-url` on `<a id="adsterra-smartlink-btn">` |
-| **Banner 728×90** | `index.html` inside `<div id="adsterra-728x90-top">` (Desktop Leaderboard) |
-| **Banner 468×60** | `index.html` inside `<div id="adsterra-468x60-top">` & `<div id="adsterra-468x60-mid">` |
-| **Banner 320×50** | `index.html` inside `<div id="adsterra-320x50-top">` & `<div id="adsterra-320x50-sticky">` |
-| **Banner 300×250** | `index.html` inside `<div id="adsterra-300x250">` (Sidebar Medium Rectangle) |
-| **Banner 160×600** | `index.html` inside `<div id="adsterra-160x600">` (Sidebar Wide Skyscraper) |
-| **Banner 160×300** | `index.html` inside `<div id="adsterra-160x300">` (Sidebar Vertical Banner) |
-
-## Deploy / Import to Hosting
-- **Vercel / Netlify / Cloudflare Pages**: Connect this GitHub repository, leave Build Command empty, and set Output / Publish Directory to `.` (root).
+## Deploy / Import to Netlify or Other Hosting
+- **Netlify / Vercel / Cloudflare Pages**: Connect `shadow99-np/careerpulse-jobs`, leave Build Command empty, and set Publish / Output Directory to `.` (root).
 - **GitHub Pages**: Go to **Settings → Pages → Build and deployment → Deploy from a branch**, select `main` and `/ (root)`.

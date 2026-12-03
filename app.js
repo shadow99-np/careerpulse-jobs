@@ -247,13 +247,14 @@ function renderJobs() {
   jobCountEl.textContent = `${filtered.length} open ${filtered.length === 1 ? 'position' : 'positions'}`;
 
   if (filtered.length === 0) {
-    jobsListEl.innerHTML = `
+    jobsListTopEl.innerHTML = `
       <div class="empty-state">
         <h3>No matching jobs found</h3>
         <p style="margin: 8px 0 16px;">Try clearing your search filters or browse all open positions.</p>
         <button type="button" class="btn btn-secondary btn-sm" id="reset-filters-btn">Reset Filters</button>
       </div>
     `;
+    jobsListBottomEl.innerHTML = '';
     const resetBtn = document.getElementById('reset-filters-btn');
     if (resetBtn) {
       resetBtn.addEventListener('click', () => {
@@ -270,53 +271,11 @@ function renderJobs() {
     return;
   }
 
-  // Insert Native Banner Ad slot after the 2nd job, and Smartlink Card after the 4th job
-  let html = '';
-  filtered.forEach((job, index) => {
-    html += createJobCardHTML(job);
+  const topJobs = filtered.slice(0, 2);
+  const bottomJobs = filtered.slice(2);
 
-    if (index === 1) {
-      html += `
-        <!-- ADSTERRA: NATIVE BANNER START -->
-        <div class="ad-native-card" aria-label="Sponsored Native Ad">
-          <div class="ad-native-header">
-            <span class="sponsored-badge">Sponsored • Native Banner</span>
-            <span class="ad-slot-sub">Adsterra Native Banner Container</span>
-          </div>
-          <div id="adsterra-native-banner" class="ad-slot" style="min-height: 120px; width: 100%; padding: 16px;">
-            <span class="ad-slot-title">Adsterra Native Banner Slot</span>
-            <span class="ad-slot-sub">Paste your Adsterra Native Banner &lt;script&gt; &amp; &lt;div id="container-..."&gt; here</span>
-          </div>
-        </div>
-        <!-- ADSTERRA: NATIVE BANNER END -->
-      `;
-    }
-
-    if (index === 3) {
-      html += `
-        <!-- ADSTERRA: SMARTLINK START -->
-        <div class="smartlink-card">
-          <div>
-            <span class="sponsored-badge" style="margin-bottom: 8px; display: inline-block;">Featured Partner</span>
-            <h3>Looking for Instant Remote &amp; Flexible Gigs?</h3>
-            <p>Explore verified partner openings with fast-track onboarding and weekly payouts.</p>
-          </div>
-          <a
-            href="#smartlink-url"
-            id="adsterra-smartlink-btn"
-            class="btn btn-primary"
-            rel="nofollow noopener noreferrer"
-            target="_blank"
-          >
-            View Partner Offers →
-          </a>
-        </div>
-        <!-- ADSTERRA: SMARTLINK END -->
-      `;
-    }
-  });
-
-  jobsListEl.innerHTML = html;
+  jobsListTopEl.innerHTML = topJobs.map(createJobCardHTML).join('');
+  jobsListBottomEl.innerHTML = bottomJobs.map(createJobCardHTML).join('');
 
   // Bind Apply buttons
   document.querySelectorAll('[data-apply-id]').forEach((btn) => {
@@ -467,15 +426,6 @@ if (alertForm) {
     alertForm.reset();
   });
 }
-
-// Smartlink placeholder notice (remove once real Adsterra Smartlink URL is added)
-document.addEventListener('click', (e) => {
-  const smartlink = e.target.closest('#adsterra-smartlink-btn');
-  if (smartlink && smartlink.getAttribute('href') === '#smartlink-url') {
-    e.preventDefault();
-    showToast('Replace #smartlink-url in app.js with your Adsterra Smartlink URL.');
-  }
-});
 
 // Initial render
 renderJobs();
