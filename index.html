@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerPulse — Find Real Jobs &amp; Hire Everyday Talent</title>
+  <meta
+    name="description"
+    content="CareerPulse connects verified companies offering real jobs with everyday people ready to work. Browse remote, full-time, part-time, and entry-level opportunities."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- =====================================================================
+       ADSTERRA: POPUNDER (Optional Head Placement)
+       Paste your Adsterra Popunder <script> tag here OR before </body>.
+       ===================================================================== -->
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="CareerPulse Home">
+        <span class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+          </svg>
+        </span>
+        <span>CareerPulse</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#jobs-board">Browse Jobs</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#companies">Hiring Companies</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#jobs-board" class="btn btn-secondary btn-sm">Find a Job</a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-post-job>
+          + Post a Job
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="hero-eyebrow">Trusted by 3,200+ Hiring Companies</span>
+        <h1>Real Jobs from Real Companies. Built for Everyone.</h1>
+        <p class="hero-subtitle">
+          Whether you're looking for your first remote role, a steady local career, or hiring dependable talent for your team — apply or post in under two minutes.
+        </p>
+
+        <!-- Search Bar -->
+        <form id="hero-search-form" class="search-bar" role="search">
+          <div class="search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              id="search-keyword"
+              placeholder="Job title, skill, or company (e.g. Support, Driver, Developer)"
+              aria-label="Job keyword"
+            />
+          </div>
+          <div class="search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <input
+              type="text"
+              id="search-location"
+              placeholder="City, state, or Remote"
+              aria-label="Job location"
+            />
+          </div>
+          <button type="submit" class="btn btn-primary">Search Jobs</button>
+        </form>
+
+        <!-- Quick Category Pills -->
+        <div class="quick-tags">
+          <span class="quick-tags-label">Popular:</span>
+          <button type="button" class="tag-pill" data-tag="Customer Support">Customer Support</button>
+          <button type="button" class="tag-pill" data-tag="Remote">Remote</button>
+          <button type="button" class="tag-pill" data-tag="Admin">Admin &amp; Data Entry</button>
+          <button type="button" class="tag-pill" data-tag="Operations">Operations</button>
+          <button type="button" class="tag-pill" data-tag="Tech">Tech &amp; IT</button>
+          <button type="button" class="tag-pill" data-tag="Sales">Sales</button>
+        </div>
+
+        <!-- Trust Stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>12,400+</strong>
+            <span>Verified Open Roles</span>
+          </div>
+          <div class="stat-item">
+            <strong>3,200+</strong>
+            <span>Active Employers</span>
+          </div>
+          <div class="stat-item">
+            <strong>100% Free</strong>
+            <span>For Job Seekers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ADSTERRA TOP LEADERBOARD / BANNER AREA
+         - Desktop: 728x90
+         - Tablet: 468x60
+         - Mobile: 320x50
+         =================================================================== -->
+    <section class="ad-section-strip" aria-label="Top Advertisement">
+      <div class="container">
+        <!-- ADSTERRA: BANNER 728x90 (Desktop) START -->
+        <div class="ad-wrapper ad-desktop-only">
+          <span class="ad-label">Advertisement • 728×90</span>
+          <div id="adsterra-728x90-top" class="ad-slot ad-728x90">
+            <span class="ad-slot-title">Adsterra Banner 728×90</span>
+            <span class="ad-slot-sub">Paste your 728×90 Leaderboard code here</span>
+          </div>
+        </div>
+        <!-- ADSTERRA: BANNER 728x90 (Desktop) END -->
+
+        <!-- ADSTERRA: BANNER 468x60 (Tablet) START -->
+        <div class="ad-wrapper ad-tablet-only">
+          <span class="ad-label">Advertisement • 468×60</span>
+          <div id="adsterra-468x60-top" class="ad-slot ad-468x60">
+            <span class="ad-slot-title">Adsterra Banner 468×60</span>
+            <span class="ad-slot-sub">Paste your 468×60 Full Banner code here</span>
+          </div>
+        </div>
+        <!-- ADSTERRA: BANNER 468x60 (Tablet) END -->
+
+        <!-- ADSTERRA: BANNER 320x50 (Mobile) START -->
+        <div class="ad-wrapper ad-mobile-only">
+          <span class="ad-label">Advertisement • 320×50</span>
+          <div id="adsterra-320x50-top" class="ad-slot ad-320x50">
+            <span class="ad-slot-title">Adsterra Banner 320×50</span>
+            <span class="ad-slot-sub">Paste your 320×50 Mobile Banner code here</span>
+          </div>
+        </div>
+        <!-- ADSTERRA: BANNER 320x50 (Mobile) END -->
+      </div>
+    </section>
+
+    <!-- Main Job Marketplace -->
+    <section id="jobs-board" class="marketplace-section">
+      <div class="container marketplace-grid">
+        <!-- Left Column: Job Listings -->
+        <div>
+          <div class="board-header">
+            <div>
+              <h2>Latest Job Openings</h2>
+              <p id="job-count-label" style="color: var(--ink-muted); font-size: 0.9rem; margin-top: 4px;">
+                Loading open positions...
+              </p>
+            </div>
+            <div class="board-controls">
+              <select id="sort-select" class="sort-select" aria-label="Sort jobs">
+                <option value="newest">Sort: Newest First</option>
+                <option value="salary">Sort: Highest Salary</option>
+              </select>
+              <button type="button" class="btn btn-dark btn-sm" data-open-post-job>
+                Companies: Post a Job
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter jobs by type">
+            <button type="button" class="filter-tab active" data-filter="all">All Jobs</button>
+            <button type="button" class="filter-tab" data-filter="remote">Remote</button>
+            <button type="button" class="filter-tab" data-filter="full-time">Full-Time</button>
+            <button type="button" class="filter-tab" data-filter="part-time">Part-Time</button>
+            <button type="button" class="filter-tab" data-filter="entry">Entry Level</button>
+          </div>
+
+          <!-- Dynamic Job Cards + Native Banner + Smartlink injected by app.js -->
+          <div id="jobs-list" class="jobs-list"></div>
+        </div>
+
+        <!-- Right Column: Sidebar with Alerts & Adsterra Display Units -->
+        <aside class="sidebar" aria-label="Sidebar and Sponsored Units">
+          <!-- ADSTERRA: BANNER 300x250 START -->
+          <div class="ad-wrapper">
+            <span class="ad-label">Advertisement • 300×250</span>
+            <div id="adsterra-300x250" class="ad-slot ad-300x250">
+              <span class="ad-slot-title">Adsterra Banner 300×250</span>
+              <span class="ad-slot-sub">Medium Rectangle Ad Unit</span>
+            </div>
+          </div>
+          <!-- ADSTERRA: BANNER 300x250 END -->
+
+          <!-- Job Alerts Card -->
+          <div class="sidebar-card">
+            <h3>Get Daily Job Alerts</h3>
+            <p>Receive hand-picked remote and local openings straight to your inbox every morning.</p>
+            <form id="job-alert-form" class="alert-form">
+              <input
+                type="email"
+                id="alert-email"
+                required
+                placeholder="you@example.com"
+                aria-label="Email address for job alerts"
+              />
+              <button type="submit" class="btn btn-primary btn-sm">Subscribe Free</button>
+            </form>
+          </div>
+
+          <!-- ADSTERRA: SKYSCRAPER UNITS (160x600 & 160x300) START -->
+          <div class="skyscraper-pair">
+            <div class="ad-wrapper">
+              <span class="ad-label">Ad • 160×600</span>
+              <div id="adsterra-160x600" class="ad-slot ad-160x600">
+                <span class="ad-slot-title">160×600</span>
+                <span class="ad-slot-sub">Wide<br />Skyscraper</span>
+              </div>
+            </div>
+
+            <div class="ad-wrapper">
+              <span class="ad-label">Ad • 160×300</span>
+              <div id="adsterra-160x300" class="ad-slot ad-160x300">
+                <span class="ad-slot-title">160×300</span>
+                <span class="ad-slot-sub">Vertical<br />Banner</span>
+              </div>
+            </div>
+          </div>
+          <!-- ADSTERRA: SKYSCRAPER UNITS (160x600 & 160x300) END -->
+        </aside>
+      </div>
+    </section>
+
+    <!-- Mid-Page 468x60 Banner Slot (Visible across viewports) -->
+    <section class="ad-section-strip" aria-label="Mid-Page Advertisement">
+      <div class="container">
+        <!-- ADSTERRA: BANNER 468x60 (Mid-Page) START -->
+        <div class="ad-wrapper">
+          <span class="ad-label">Advertisement • 468×60</span>
+          <div id="adsterra-468x60-mid" class="ad-slot ad-468x60">
+            <span class="ad-slot-title">Adsterra Banner 468×60</span>
+            <span class="ad-slot-sub">Paste your 468×60 Banner code here</span>
+          </div>
+        </div>
+        <!-- ADSTERRA: BANNER 468x60 (Mid-Page) END -->
+      </div>
+    </section>
+
+    <!-- How It Works (Dual-Sided: Job Seekers & Companies) -->
+    <section id="how-it-works" class="how-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Simple for Job Seekers. Fast for Companies.</h2>
+          <p>No complicated hoops or hidden fees. Connect directly and start working.</p>
+        </div>
+
+        <div class="dual-grid">
+          <div class="dual-card">
+            <span class="dual-card-badge">For Everyday Job Seekers</span>
+            <h3>Find &amp; Apply in Minutes</h3>
+            <ul class="steps-list">
+              <li>
+                <span class="step-num">1</span>
+                <span><strong>Browse verified listings:</strong> Filter by remote, part-time, full-time, or entry-level roles with transparent pay.</span>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <span><strong>One-click application:</strong> Fill out a short, human-friendly form — no 10-page questionnaires.</span>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <span><strong>Hear back directly:</strong> Your application goes straight to the company's hiring manager.</span>
+              </li>
+            </ul>
+            <a href="#jobs-board" class="btn btn-primary">Explore Open Jobs</a>
+          </div>
+
+          <div class="dual-card">
+            <span class="dual-card-badge">For Hiring Companies</span>
+            <h3>Hire Dependable Talent</h3>
+            <ul class="steps-list">
+              <li>
+                <span class="step-num">1</span>
+                <span><strong>Post your opening:</strong> Add your role title, pay range, and location in under 60 seconds.</span>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <span><strong>Reach real applicants:</strong> Connect with motivated candidates across customer support, ops, sales, and tech.</span>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <span><strong>Interview &amp; hire:</strong> Review clean applicant profiles and schedule interviews right away.</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-dark" data-open-post-job>Post a Job Opening</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Hiring Companies -->
+    <section id="companies" class="companies-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Companies Actively Hiring Today</h2>
+          <p>Verified employers offering competitive pay and clear growth paths.</p>
+        </div>
+
+        <div class="companies-grid">
+          <div class="company-tile">
+            <div class="company-avatar" style="background-color: #0d9488;">NC</div>
+            <div>
+              <strong>NorthStar Commerce</strong>
+              <span>14 open roles</span>
+            </div>
+          </div>
+          <div class="company-tile">
+            <div class="company-avatar" style="background-color: #1e293b;">SR</div>
+            <div>
+              <strong>SwiftRoute Delivery</strong>
+              <span>9 open roles</span>
+            </div>
+          </div>
+          <div class="company-tile">
+            <div class="company-avatar" style="background-color: #0369a1;">BP</div>
+            <div>
+              <strong>BrightPixel Studio</strong>
+              <span>6 open roles</span>
+            </div>
+          </div>
+          <div class="company-tile">
+            <div class="company-avatar" style="background-color: #0f766e;">HH</div>
+            <div>
+              <strong>HarborHealth Clinic</strong>
+              <span>11 open roles</span>
+            </div>
+          </div>
+          <div class="company-tile">
+            <div class="company-avatar" style="background-color: #b45309;">CP</div>
+            <div>
+              <strong>CityPulse Media</strong>
+              <span>8 open roles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="brand footer-brand">
+            <span class="brand-mark">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </span>
+            <span>CareerPulse</span>
+          </a>
+          <p style="font-size: 0.875rem; max-width: 280px;">
+            Connecting verified companies with everyday job seekers worldwide. Simple, transparent, and free for candidates.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>For Candidates</h4>
+          <ul>
+            <li><a href="#jobs-board">Browse All Jobs</a></li>
+            <li><a href="#jobs-board">Remote Jobs</a></li>
+            <li><a href="#jobs-board">Entry-Level Roles</a></li>
+            <li><a href="#how-it-works">How Applying Works</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>For Companies</h4>
+          <ul>
+            <li><a href="#" data-open-post-job>Post a Job</a></li>
+            <li><a href="#companies">Featured Employers</a></li>
+            <li><a href="#how-it-works">Hiring Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#how-it-works">About CareerPulse</a></li>
+            <li><a href="#jobs-board">Privacy Policy</a></li>
+            <li><a href="#jobs-board">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 CareerPulse Jobs. All rights reserved.</span>
+        <span>Built for fast static hosting (Vercel, Netlify, GitHub Pages, Cloudflare Pages).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       ADSTERRA: MOBILE STICKY 320x50 BANNER (Visible on Mobile Screens)
+       ===================================================================== -->
+  <div class="mobile-sticky-ad" aria-label="Mobile Sticky Advertisement">
+    <div id="adsterra-320x50-sticky" class="ad-slot ad-320x50">
+      <span class="ad-slot-title">Adsterra Mobile 320×50</span>
+    </div>
+  </div>
+
+  <!-- Apply for Job Modal -->
+  <div id="apply-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="apply-modal-heading">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="hero-eyebrow" style="margin-bottom: 8px;">Quick Application</span>
+          <h2 id="apply-modal-heading" style="font-size: 1.35rem;">Apply for <span id="apply-job-title">Job</span></h2>
+          <p id="apply-company-name" style="color: var(--ink-secondary); font-size: 0.9rem; margin-top: 4px;"></p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+
+      <form id="apply-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="applicant-name">Full Name *</label>
+            <input type="text" id="applicant-name" required placeholder="Alex Rivera" />
+          </div>
+          <div class="form-group">
+            <label for="applicant-email">Email Address *</label>
+            <input type="email" id="applicant-email" required placeholder="alex@example.com" />
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="applicant-phone">Phone Number</label>
+            <input type="tel" id="applicant-phone" placeholder="+1 (555) 234-5678" />
+          </div>
+          <div class="form-group">
+            <label for="applicant-exp">Experience Level *</label>
+            <select id="applicant-exp" required>
+              <option value="Entry Level (0-1 yrs)">Entry Level (0–1 yrs)</option>
+              <option value="Mid Level (2-4 yrs)">Mid Level (2–4 yrs)</option>
+              <option value="Senior (5+ yrs)">Senior (5+ yrs)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="applicant-resume">Resume / CV (Optional)</label>
+          <input type="file" id="applicant-resume" accept=".pdf,.doc,.docx" />
+        </div>
+
+        <div class="form-group">
+          <label for="applicant-note">Why are you a great fit? *</label>
+          <textarea id="applicant-note" rows="3" required placeholder="Briefly share your background or availability..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Post a Job Modal (For Companies) -->
+  <div id="post-job-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="post-modal-heading">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="hero-eyebrow" style="margin-bottom: 8px;">For Employers</span>
+          <h2 id="post-modal-heading" style="font-size: 1.35rem;">Post a New Job Opening</h2>
+          <p style="color: var(--ink-secondary); font-size: 0.9rem; margin-top: 4px;">
+            Your listing will appear immediately on the CareerPulse job board.
+          </p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+
+      <form id="post-job-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="post-company">Company Name *</label>
+            <input type="text" id="post-company" required placeholder="Acme Logistics" />
+          </div>
+          <div class="form-group">
+            <label for="post-title">Job Title *</label>
+            <input type="text" id="post-title" required placeholder="Customer Care Associate" />
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="post-location">Location *</label>
+            <input type="text" id="post-location" required placeholder="Remote or City, State" />
+          </div>
+          <div class="form-group">
+            <label for="post-salary">Salary / Pay Range *</label>
+            <input type="text" id="post-salary" required placeholder="$45,000 – $55,000 / yr" />
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="post-type">Job Type *</label>
+            <select id="post-type" required>
+              <option value="Full-Time">Full-Time</option>
+              <option value="Part-Time">Part-Time</option>
+              <option value="Contract">Contract</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="post-level">Experience Level *</label>
+            <select id="post-level" required>
+              <option value="Entry Level">Entry Level</option>
+              <option value="Mid Level">Mid Level</option>
+              <option value="Senior Level">Senior Level</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="post-category">Category *</label>
+          <select id="post-category" required>
+            <option value="Customer Support">Customer Support</option>
+            <option value="Admin & Office">Admin &amp; Office</option>
+            <option value="Operations">Operations &amp; Logistics</option>
+            <option value="Tech & IT">Tech &amp; IT</option>
+            <option value="Sales">Sales &amp; Marketing</option>
+            <option value="Design">Design &amp; Creative</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="post-description">Role Description *</label>
+          <textarea id="post-description" rows="3" required placeholder="Describe daily responsibilities, schedule, and key requirements..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Publish Job Listing</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+
+  <!-- =====================================================================
+       ADSTERRA: POPUNDER & SOCIAL BAR SCRIPTS
+       Paste your Adsterra Popunder and Social Bar <script> tags right below
+       before the closing </body> tag.
+       ===================================================================== -->
+  <!-- ADSTERRA: POPUNDER SCRIPT START -->
+  <!-- Paste Popunder <script> here -->
+  <!-- ADSTERRA: POPUNDER SCRIPT END -->
+
+  <!-- ADSTERRA: SOCIAL BAR SCRIPT START -->
+  <!-- Paste Social Bar <script> here -->
+  <!-- ADSTERRA: SOCIAL BAR SCRIPT END -->
+</body>
+</html>
